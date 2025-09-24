@@ -1,0 +1,7 @@
+Hello c++
+Hello Python 
+Hello Faheem
+Hello Varshith
+Hello World
+Hello Python
+Hello c++
